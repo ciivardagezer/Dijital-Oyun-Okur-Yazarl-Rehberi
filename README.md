@@ -1,1 +1,0 @@
-# Dijital-Oyun-Okur-Yazarl-Rehberi
